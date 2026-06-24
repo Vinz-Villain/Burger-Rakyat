@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BurGer Rakyat — Enak, Kenyang, Murah!</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700;900&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="#">BurGer<span class="logo-dot"></span>Rakyat</a>
+  <ul class="nav-links">
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#promo">Promo</a></li>
+    <li><a href="#lokasi">Lokasi</a></li>
+    <li><a href="#kontak" class="nav-order">Pesan Sekarang</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-badge">🍔 Burger Nusantara #1</div>
+    <h1>
+      Burger <span class="hl">Lezat</span><br>
+      Harga yang<br>
+      <span class="hl">Ramah</span> Kantong!
+    </h1>
+    <p class="hero-sub">
+      Daging segar, saus spesial, roti empuk — semua bisa kamu nikmati mulai dari Rp 15.000 aja. Kenyang, puas, dan bikin nagih!
+    </p>
+    <div class="hero-actions">
+      <a href="#menu" class="btn-big btn-orange">Lihat Menu Kami</a>
+      <a href="https://wa.me/62895605274321" class="btn-big btn-ghost">📲 Pesan via WA</a>
+    </div>
+    <div class="hero-price-tag">
+      <div class="price-pill">Rp 15rb–30rb</div>
+      <div class="price-desc">Harga Rakyat<br>Rasa Pejabat 🎉</div>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-img-wrap">
+      <div class="hero-img-bg"></div>
+      <img class="hero-img"
+        src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=85&fit=crop"
+        alt="Burger lezat BurgerRakyat"
+        loading="eager">
+    </div>
+    <div class="badge-float badge-1">
+      <span class="badge-icon">⭐</span>
+      <div>
+        <div style="font-size:1.1rem; font-weight:900; color:var(--orange);">4.9</div>
+        <div style="font-size:0.7rem; color:var(--gray);">Rating pelanggan</div>
+      </div>
+    </div>
+    <div class="badge-float badge-2">
+      <span class="badge-icon">🔥</span>
+      <div>
+        <div style="font-weight:800;">500+ order/hari</div>
+        <div style="font-size:0.7rem; color:var(--gray);">Terjual hari ini</div>
+      </div>
+    </div>
+    <div class="badge-float badge-3">
+      <span class="badge-icon">💰</span>
+      <div>
+        <div style="font-weight:800;">Mulai 15rb!</div>
+        <div style="font-size:0.7rem; color:var(--gray);">Harga terjangkau</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="strip-inner">
+    <span>Burger Ori</span><span>Burger Keju</span><span>Burger Doble</span>
+    <span>Burger Pedas</span><span>Burger Spesial</span><span>Kentang Goreng</span>
+    <span>Es Teh Manis</span><span>Burger Ori</span><span>Burger Keju</span>
+    <span>Burger Doble</span><span>Burger Pedas</span><span>Burger Spesial</span>
+    <span>Kentang Goreng</span><span>Es Teh Manis</span>
+  </div>
+</div>
+
+<section id="menu" class="menu-section">
+  <div class="section-head">
+    <div class="section-tag">Menu Favorit</div>
+    <h2 class="section-title">Semua Enak,<br><span>Semua Murah!</span></h2>
+  </div>
+
+  <div class="menu-grid">
+    <div class="menu-card best-seller">
+      <div style="overflow:hidden; height:200px;">
+        <img class="menu-img" src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=500&q=80&fit=crop" alt="Burger Ori">
+      </div>
+      <div class="menu-body">
+        <div class="menu-name">Burger Ori</div>
+        <div class="menu-desc">Daging sapi pilihan, selada segar, tomat, bawang, saus spesial kami</div>
+        <div class="menu-footer">
+          <div class="menu-price">Rp 20.000</div>
+          <button class="add-btn btn-pesan" data-item="Burger Ori" aria-label="Tambah ke pesanan">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <div style="overflow:hidden; height:200px;">
+        <img class="menu-img" src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=500&q=80&fit=crop" alt="Burger Keju">
+      </div>
+      <div class="menu-body">
+        <div class="menu-name">Burger Jawa</div>
+        <div class="menu-desc">Double cheese meleleh, daging juicy, dan saus mustard spesial</div>
+        <div class="menu-footer">
+          <div class="menu-price">Rp 15.000</div>
+          <button class="add-btn btn-pesan" data-item="Burger Keju" aria-label="Tambah ke pesanan">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <div style="overflow:hidden; height:200px;">
+        <img class="menu-img" src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=500&q=80&fit=crop" alt="Burger Keju">
+      </div>
+      <div class="menu-body">
+        <div class="menu-name">Burger Keju</div>
+        <div class="menu-desc">Double cheese meleleh, daging juicy, dan saus mustard spesial</div>
+        <div class="menu-footer">
+          <div class="menu-price">Rp 20.000</div>
+          <button class="add-btn btn-pesan" data-item="Burger Keju" aria-label="Tambah ke pesanan">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <div style="overflow:hidden; height:200px;">
+        <img class="menu-img" src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=500&q=80&fit=crop" alt="Burger Keju">
+      </div>
+      <div class="menu-body">
+        <div class="menu-name">Burger Keju</div>
+        <div class="menu-desc">Double cheese meleleh, daging juicy, dan saus mustard spesial</div>
+        <div class="menu-footer">
+          <div class="menu-price">Rp 20.000</div>
+          <button class="add-btn btn-pesan" data-item="Burger Keju" aria-label="Tambah ke pesanan">+</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="why-section">
+  <div class="section-head">
+    <div class="section-tag">Kenapa BurgerRakyat?</div>
+    <h2 class="section-title" style="color:var(--white);">Bukan cuma murah,<br><span>tapi juga berkualitas.</span></h2>
+  </div>
+
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="why-icon">🥩</div>
+      <h3>Daging Segar Harian</h3>
+      <p>Kita nggak pakai daging beku. Fresh tiap hari langsung dari supplier terpercaya.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">👨‍🍳</div>
+      <h3>Dimasak Fresh</h3>
+      <p>Setiap burger dimasak baru setelah ada pesanan. Dijamin panas dan lezat!</p>
+    </div>
+  </div>
+</section>
+
+<section id="promo" class="promo-section">
+  <div class="promo-banner">
+    <div>
+      <div class="promo-tag">⚡ Promo Terbatas</div>
+      <h2>Beli 2 Burger,<br>Gratis 1 Es Teh!</h2>
+      <p>Berlaku setiap hari sampai jam 9 malam. Yuk, ajak teman makan bareng!</p>
+    </div>
+    <a href="https://wa.me/62895605274321?text=Halo%2C%20mau%20order%20promo%20beli%202%20gratis%201%20es%20teh!" class="promo-btn">Klaim Promo →</a>
+  </div>
+</section>
+
+<section id="lokasi" class="lokasi-section">
+  <div class="lokasi-wrap">
+    <div>
+      <h2>Temukan Kami</h2>
+      <div class="lokasi-detail">
+        <div class="lokasi-item">
+          <div class="lokasi-icon">📍</div>
+          <div>
+            <div class="lokasi-label">Alamat</div>
+            <div>Jl. Pahlawan No. 88, Ketintang, Surabaya Selatan</div>
+          </div>
+        </div>
+        <div class="lokasi-item">
+          <div class="lokasi-icon">🕐</div>
+          <div>
+            <div class="lokasi-label">Jam Buka</div>
+            <div>Setiap hari: 10.00 – 22.00 WIB</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="map-placeholder">
+      <div style="font-size:3.5rem;">📍</div>
+      <p>Jl. Pahlawan No. 88, Surabaya</p>
+      <a href="https://maps.google.com" target="_blank" class="btn-big btn-orange" style="font-size:0.85rem; padding:0.6rem 1.4rem; margin-top:0.5rem;">Buka di Google Maps</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <a class="logo" href="#">BurGer<span class="logo-dot"></span>Rakyat</a>
+  <div class="footer-mid">© 2026 BurgerRakyat · Dibuat untuk Template UMKM</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
